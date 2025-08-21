@@ -1,0 +1,23 @@
+{
+  "name": "blockchain-voting-system",
+  "version": "1.0.0",
+  "description": "Simple blockchain voting system",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx hardhat test",
+    "compile": "npx hardhat compile",
+    "deploy": "npx hardhat run scripts/deploy.js",
+    "dev": "npx hardhat node",
+    "frontend": "cd frontend && python3 -m http.server 8000"
+  },
+  "keywords": ["blockchain", "voting", "solidity", "ethereum"],
+  "author": "Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "web3": "^4.3.0"
+  }
+}
